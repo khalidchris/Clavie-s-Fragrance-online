@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clavie's Fragrance | Luxury Perfume Oils in Accra</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #100b12;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .top-banner {
+      background: #c99a4b;
+      color: #120b09;
+      text-align: center;
+      padding: 10px 5%;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    header {
+      min-height: 100vh;
+      background: linear-gradient(120deg, rgba(16,11,18,0.94), rgba(16,11,18,0.65)), url('https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      padding: 24px 7%;
+      display: flex;
+      flex-direction: column;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: 900;
+      letter-spacing: 0.5px;
+    }
+
+    .logo span {
+      color: #c99a4b;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      align-items: center;
+      font-size: 15px;
+      color: #f1e9ec;
+    }
+
+    .nav-links a:hover {
+      color: #c99a4b;
+    }
+
+    .nav-order {
+      background: #c99a4b;
+      color: #120b09;
+      padding: 11px 18px;
+      border-radius: 999px;
+      font-weight: 800;
+    }
+
+    .hero {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 45px;
+      align-items: center;
+      padding-top: 60px;
+    }
+
+    .hero h1 {
+      font-size: clamp(42px, 7vw, 82px);
+      line-height: 1.02;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 span {
+      color: #c99a4b;
+    }
+
+    .hero p {
+      color: #efe2e7;
+      max-width: 650px;
+      font-size: 19px;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 24px;
+      border-radius: 999px;
+      font-weight: 800;
+      transition: 0.3s ease;
+    }
+
+    .btn-primary {
+      background: #c99a4b;
+      color: #120b09;
+    }
+
+    .btn-primary:hover {
+      background: #fff;
+      transform: translateY(-3px);
+    }
+
+    .btn-outline {
+      border: 1px solid #c99a4b;
+      color: #c99a4b;
+    }
+
+    .btn-outline:hover {
+      background: #c99a4b;
+      color: #120b09;
+      transform: translateY(-3px);
+    }
+
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      color: #f4d9a8;
+      font-size: 14px;
+    }
+
+    .trust-pill {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      padding: 9px 14px;
+      border-radius: 999px;
+    }
+
+    .hero-card {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.16);
+      border-radius: 30px;
+      padding: 25px;
+      backdrop-filter: blur(14px);
+      box-shadow: 0 30px 80px rgba(0,0,0,0.35);
+    }
+
+    .hero-card img {
+      width: 100%;
+      height: 330px;
+      object-fit: cover;
+      border-radius: 24px;
+      margin-bottom: 20px;
+    }
+
+    .hero-card h3 {
+      font-size: 24px;
+      margin-bottom: 10px;
+      color: #c99a4b;
+    }
+
+    .hero-card p {
+      font-size: 15px;
+      color: #ddd;
+      margin-bottom: 0;
+    }
+
+    section {
+      padding: 80px 7%;
+    }
+
+    .section-title {
+      max-width: 720px;
+      margin: 0 auto 45px;
+      text-align: center;
+    }
+
+    .section-title h2 {
+      font-size: clamp(30px, 4vw, 44px);
+      margin-bottom: 12px;
+    }
+
+    .section-title p {
+      color: #cfc3ca;
+    }
+
+    .categories {
+      background: #160f18;
+    }
+
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .category-card {
+      background: #211525;
+      border: 1px solid #322238;
+      border-radius: 24px;
+      padding: 28px;
+      min-height: 190px;
+      transition: 0.3s;
+    }
+
+    .category-card:hover {
+      transform: translateY(-8px);
+      border-color: #c99a4b;
+    }
+
+    .category-card .icon {
+      font-size: 34px;
+      margin-bottom: 16px;
+    }
+
+    .category-card h3 {
+      color: #c99a4b;
+      margin-bottom: 10px;
+    }
+
+    .category-card p {
+      color: #cfc3ca;
+      font-size: 15px;
+    }
+
+    .products {
+      background: #100b12;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .product-card {
+      background: #1b121e;
+      border: 1px solid #322238;
+      border-radius: 28px;
+      overflow: hidden;
+      transition: 0.3s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-8px);
+      border-color: #c99a4b;
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+    }
+
+    .product-content {
+      padding: 24px;
+    }
+
+    .tag {
+      display: inline-block;
+      color: #120b09;
+      background: #c99a4b;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .product-content h3 {
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    .product-content p {
+      color: #cfc3ca;
+      font-size: 15px;
+      margin-bottom: 16px;
+    }
+
+    .price {
+      color: #c99a4b;
+      font-size: 21px;
+      font-weight: 900;
+      margin-bottom: 18px;
+    }
+
+    .order-btn {
+      display: block;
+      text-align: center;
+      background: #c99a4b;
+      color: #120b09;
+      padding: 13px;
+      border-radius: 16px;
+      font-weight: 900;
+    }
+
+    .recommend {
+      background: linear-gradient(135deg, #211525, #100b12);
+    }
+
+    .recommend-box {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 35px;
+      align-items: center;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid #322238;
+      border-radius: 32px;
+      padding: 38px;
+    }
+
+    .recommend-box h2 {
+      font-size: clamp(30px, 4vw, 46px);
+      margin-bottom: 16px;
+    }
+
+    .recommend-box p {
+      color: #cfc3ca;
+      margin-bottom: 22px;
+    }
+
+    .steps {
+      display: grid;
+      gap: 15px;
+    }
+
+    .step {
+      background: #160f18;
+      border: 1px solid #322238;
+      padding: 18px;
+      border-radius: 18px;
+      color: #ddd;
+    }
+
+    .step strong {
+      color: #c99a4b;
+    }
+
+    .delivery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .delivery-card {
+      background: #1b121e;
+      border: 1px solid #322238;
+      border-radius: 24px;
+      padding: 28px;
+    }
+
+    .delivery-card h3 {
+      color: #c99a4b;
+      margin-bottom: 10px;
+    }
+
+    .delivery-card p {
+      color: #cfc3ca;
+    }
+
+    .contact {
+      background: #160f18;
+    }
+
+    .contact-box {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 30px;
+      background: #100b12;
+      border: 1px solid #322238;
+      border-radius: 32px;
+      padding: 38px;
+    }
+
+    .contact-info h2 {
+      font-size: 38px;
+      margin-bottom: 14px;
+    }
+
+    .contact-info p {
+      color: #cfc3ca;
+      margin-bottom: 14px;
+    }
+
+    .detail {
+      background: #1b121e;
+      border: 1px solid #322238;
+      border-radius: 17px;
+      padding: 15px;
+      margin-top: 12px;
+      color: #ddd;
+    }
+
+    form {
+      display: grid;
+      gap: 14px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 15px;
+      border-radius: 15px;
+      border: 1px solid #3a2940;
+      outline: none;
+      background: #1b121e;
+      color: #fff;
+      font-size: 15px;
+    }
+
+    textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    button {
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    footer {
+      background: #080508;
+      color: #aaa;
+      text-align: center;
+      padding: 28px 7%;
+      border-top: 1px solid #2a1b30;
+    }
+
+    .float-whatsapp {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 999;
+      background: #25d366;
+      color: #fff;
+      padding: 15px 20px;
+      border-radius: 999px;
+      font-weight: 900;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+    }
+
+    @media (max-width: 950px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hero,
+      .recommend-box,
+      .contact-box {
+        grid-template-columns: 1fr;
+      }
+
+      .category-grid,
+      .product-grid,
+      .delivery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 620px) {
+      header,
+      section {
+        padding-left: 5%;
+        padding-right: 5%;
+      }
+
+      .category-grid,
+      .product-grid,
+      .delivery-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .recommend-box,
+      .contact-box {
+        padding: 24px;
+      }
+
+      .float-whatsapp {
+        left: 18px;
+        right: 18px;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-banner">Premium perfume oils in Accra • Order directly on WhatsApp</div>
+
+  <header id="home">
+    <nav>
+      <div class="logo">Clavie's <span>Fragrance</span></div>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#products">Best Sellers</a>
+        <a href="#delivery">Delivery</a>
+        <a class="nav-order" href="https://wa.me/233502089750" target="_blank">Order Now</a>
+      </div>
+    </nav>
+
+    <div class="hero">
+      <div>
+        <h1>Luxury <span>perfume oils</span> for every mood.</h1>
+        <p>Discover long-lasting perfume oils, oud-inspired scents, sweet blends, fresh everyday oils and gift-ready fragrance sets in Accra.</p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">Browse Scents</a>
+          <a class="btn btn-outline" href="https://wa.me/233502089750?text=Hello%20Clavie's%20Fragrance%2C%20I%20want%20help%20choosing%20a%20perfume%20oil." target="_blank">Help Me Choose</a>
+        </div>
+
+        <div class="trust-row">
+          <span class="trust-pill">Long-lasting oils</span>
+          <span class="trust-pill">WhatsApp orders</span>
+          <span class="trust-pill">Accra-based</span>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?auto=format&fit=crop&w=900&q=80" alt="Perfume bottle">
+        <h3>Find your signature scent</h3>
+        <p>Tell us your budget, occasion and preferred fragrance type. We’ll recommend a scent that matches your style.</p>
+      </div>
+    </div>
+  </header>
+
+  <section class="categories" id="categories">
+    <div class="section-title">
+      <h2>Shop by fragrance style</h2>
+      <p>Make it easy for customers to choose the perfect scent without scrolling endlessly through social media.</p>
+    </div>
+
+    <div class="category-grid">
+      <div class="category-card">
+        <div class="icon">🌹</div>
+        <h3>Sweet & Romantic</h3>
+        <p>Soft, warm and memorable scents for dates, events and daily confidence.</p>
+      </div>
+      <div class="category-card">
+        <div class="icon">🌿</div>
+        <h3>Fresh Everyday</h3>
+        <p>Clean, simple and refreshing oils for school, work and casual outings.</p>
+      </div>
+      <div class="category-card">
+        <div class="icon">🔥</div>
+        <h3>Bold & Oud</h3>
+        <p>Strong, rich and attention-grabbing oils for people who love luxury scents.</p>
+      </div>
+      <div class="category-card">
+        <div class="icon">🎁</div>
+        <h3>Gift Sets</h3>
+        <p>Beautiful fragrance packages for birthdays, anniversaries and surprises.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="products" id="products">
+    <div class="section-title">
+      <h2>Best-selling demo products</h2>
+      <p>These are sample products for the demo. The business can replace them with real product names, images and prices.</p>
+    </div>
+
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1587017539504-67cfbddac569?auto=format&fit=crop&w=900&q=80" alt="Perfume oil">
+        <div class="product-content">
+          <span class="tag">Fresh</span>
+          <h3>Clean Fresh Oil</h3>
+          <p>A light everyday fragrance oil for people who love a clean and simple scent.</p>
+          <div class="price">From GH₵35</div>
+          <a class="order-btn" href="https://wa.me/233502089750?text=Hello%20Clavie's%20Fragrance%2C%20I%20want%20to%20order%20Clean%20Fresh%20Oil." target="_blank">Order on WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=900&q=80" alt="Luxury perfume">
+        <div class="product-content">
+          <span class="tag">Luxury</span>
+          <h3>Royal Oud Blend</h3>
+          <p>A bold, premium oil for special occasions, night outings and lasting presence.</p>
+          <div class="price">From GH₵60</div>
+          <a class="order-btn" href="https://wa.me/233502089750?text=Hello%20Clavie's%20Fragrance%2C%20I%20want%20to%20order%20Royal%20Oud%20Blend." target="_blank">Order on WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80" alt="Perfume bottle">
+        <div class="product-content">
+          <span class="tag">Sweet</span>
+          <h3>Vanilla Rose Oil</h3>
+          <p>A soft, sweet and warm perfume oil for romantic and everyday wear.</p>
+          <div class="price">From GH₵45</div>
+          <a class="order-btn" href="https://wa.me/233502089750?text=Hello%20Clavie's%20Fragrance%2C%20I%20want%20to%20order%20Vanilla%20Rose%20Oil." target="_blank">Order on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="recommend" id="recommend">
+    <div class="recommend-box">
+      <div>
+        <h2>Not sure which oil to pick?</h2>
+        <p>Customers can message directly and get a recommendation based on their budget, gender preference, occasion and scent style.</p>
+        <a class="btn btn-primary" href="https://wa.me/233502089750?text=Hello%20Clavie's%20Fragrance%2C%20please%20recommend%20a%20perfume%20oil%20for%20me." target="_blank">Get Recommendation</a>
+      </div>
+
+      <div class="steps">
+        <div class="step"><strong>1.</strong> Tell us your budget.</div>
+        <div class="step"><strong>2.</strong> Choose sweet, fresh, bold, oud or soft.</div>
+        <div class="step"><strong>3.</strong> Receive a quick scent suggestion on WhatsApp.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="delivery">
+    <div class="section-title">
+      <h2>Easy ordering experience</h2>
+      <p>This section helps customers trust the business and understand how to buy faster.</p>
+    </div>
+
+    <div class="delivery-grid">
+      <div class="delivery-card">
+        <h3>WhatsApp Ordering</h3>
+        <p>Tap any product and send an order request instantly without filling long forms.</p>
+      </div>
+      <div class="delivery-card">
+        <h3>Accra Location</h3>
+        <p>Based around Okomfo Yartey Street, Ablekuma, Accra.</p>
+      </div>
+      <div class="delivery-card">
+        <h3>Delivery Support</h3>
+        <p>Customers can request pickup or delivery details directly through WhatsApp.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="contact-box">
+      <div class="contact-info">
+        <h2>Place your order</h2>
+        <p>Send your scent preference and budget. The team can recommend the right perfume oil for you.</p>
+        <div class="detail"><strong>Phone:</strong> +233 50 208 9750</div>
+        <div class="detail"><strong>Location:</strong> Okomfo Yartey St, Ablekuma, Accra</div>
+        <div class="detail"><strong>Order method:</strong> WhatsApp message</div>
+      </div>
+
+      <form onsubmit="sendOrder(event)">
+        <input type="text" id="name" placeholder="Your name" required>
+        <select id="style" required>
+          <option value="">Choose scent style</option>
+          <option>Sweet and romantic</option>
+          <option>Fresh everyday</option>
+          <option>Bold and oud</option>
+          <option>Soft and powdery</option>
+          <option>Gift set</option>
+        </select>
+        <input type="text" id="budget" placeholder="Budget e.g. GH₵50" required>
+        <textarea id="details" placeholder="Any extra details? e.g. for work, church, date night, birthday gift"></textarea>
+        <button class="btn btn-primary" type="submit">Send Request on WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>Demo website concept for Clavie's Fragrance • Built to improve product browsing and WhatsApp orders.</p>
+  </footer>
+
+  <a class="float-whatsapp" href="https://wa.me/233502089750" target="_blank">Chat on WhatsApp</a>
+
+  <script>
+    function sendOrder(event) {
+      event.preventDefault();
+
+      const name = document.getElementById('name').value.trim();
+      const style = document.getElementById('style').value;
+      const budget = document.getElementById('budget').value.trim();
+      const details = document.getElementById('details').value.trim();
+
+      const text = `Hello Clavie's Fragrance, my name is ${name}. I want a ${style} perfume oil. My budget is ${budget}. ${details ? 'Extra details: ' + details : ''}`;
+      const url = `https://wa.me/233502089750?text=${encodeURIComponent(text)}`;
+
+      window.open(url, '_blank');
+    }
+  </script>
+</body>
+</html>
